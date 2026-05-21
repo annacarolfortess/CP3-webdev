@@ -1,10 +1,7 @@
 let jogadores = ["Giorgian de Arrascaeta", "Cristiano Ronaldo", "Lionel Messi"];
 
-// RENDERIZAÇÃO INICIAL
 renderizarLista();
 
-
-// LOGIN
 function fazerLogin() {
 
     let usuario = document.getElementById("usuario").value;
@@ -14,13 +11,11 @@ function fazerLogin() {
 
     erro.textContent = "";
 
-    // VALIDAÇÃO CAMPOS VAZIOS
     if (usuario === "" || senha === "") {
         erro.textContent = "Preencha todos os campos.";
         return;
     }
 
-    // LOGIN CORRETO
     if (usuario === "aluno" && senha === "fiap2025") {
 
         document.getElementById("login-section")
@@ -34,8 +29,6 @@ function fazerLogin() {
     }
 }
 
-
-// RENDERIZAR LISTA
 function renderizarLista() {
 
     let lista = document.getElementById("lista");
@@ -62,8 +55,6 @@ function renderizarLista() {
     }
 }
 
-
-// ADICIONAR NO FINAL
 function adicionarFinal() {
 
     let input = document.getElementById("novo-item");
@@ -74,7 +65,6 @@ function adicionarFinal() {
 
     erro.textContent = "";
 
-    // VALIDAÇÃO
     if (valor === "") {
         erro.textContent = "Digite um jogador.";
         return;
@@ -87,8 +77,6 @@ function adicionarFinal() {
     renderizarLista();
 }
 
-
-// ADICIONAR NO INÍCIO
 function adicionarInicio() {
 
     let input = document.getElementById("novo-item");
@@ -99,7 +87,6 @@ function adicionarInicio() {
 
     erro.textContent = "";
 
-    // VALIDAÇÃO
     if (valor === "") {
         erro.textContent = "Digite um jogador.";
         return;
@@ -112,8 +99,6 @@ function adicionarInicio() {
     renderizarLista();
 }
 
-
-// EDITAR ITEM
 function editarItem(indice) {
 
     let novoValor = prompt(
@@ -121,14 +106,12 @@ function editarItem(indice) {
         jogadores[indice]
     );
 
-    // CANCELAR
     if (novoValor === null) {
         return;
     }
 
     novoValor = novoValor.trim();
 
-    // CAMPO VAZIO
     if (novoValor === "") {
         return;
     }
@@ -138,8 +121,6 @@ function editarItem(indice) {
     renderizarLista();
 }
 
-
-// REMOVER ITEM
 function removerItem(indice) {
 
     jogadores.splice(indice, 1);
