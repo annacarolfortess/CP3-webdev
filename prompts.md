@@ -33,19 +33,23 @@ Regras:
 - Não permitir campos vazios
 - Ao cancelar edição, manter item original
 - Remover item pelo índice
+- Os campos de login não podem ser enviados vazios
+- Nenhum item pode ser salvo com o campo vazio — a mensagem de erro deve aparecer na tela
+- Ao editar um item, se o usuário cancelar ou confirmar com o campo vazio, o item original deve permanecer sem alteração
+- A remoção de um item deve considerar sua posição na lista, não o seu valor — para evitar que itens com o mesmo texto sejam removidos ao mesmo tempo
 
 ---
 
 # Problemas 
 
 ## ChatGPT
-- CSS muito básico 
+- CSS muito básico
 
 ## Gemini
-- Usou muitas funções desconhecidas
+- Usou muitas funções desconhecidas e desatualizadas, além de ignorar o pedido de não utilização de bibliotecas externas  
 
-## Copilot
-- Estrutura incompleta
+## Claude
+- Ignorou pedidos referente a não utilizar estruturas não aprendidas
 
 ---
 

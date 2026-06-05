@@ -1,4 +1,4 @@
-let jogadores = ["Giorgian de Arrascaeta", "Cristiano Ronaldo", "Lionel Messi"];
+let filmes = ["Maze runner", "Jogos vorazes", "Harry Potter"];
 
 renderizarLista();
 
@@ -35,11 +35,11 @@ function renderizarLista() {
 
     lista.innerHTML = "";
 
-    for (let i = 0; i < jogadores.length; i++) {
+    for (let i = 0; i < filmes.length; i++) {
 
         lista.innerHTML += `
             <li>
-                ${jogadores[i]}
+                ${filmes[i]}
 
                 <div class="acoes">
                     <button onclick="editarItem(${i})">
@@ -66,11 +66,11 @@ function adicionarFinal() {
     erro.textContent = "";
 
     if (valor === "") {
-        erro.textContent = "Digite um jogador.";
+        erro.textContent = "Digite um filme.";
         return;
     }
 
-    jogadores.push(valor);
+    filmes.push(valor);
 
     input.value = "";
 
@@ -88,11 +88,11 @@ function adicionarInicio() {
     erro.textContent = "";
 
     if (valor === "") {
-        erro.textContent = "Digite um jogador.";
+        erro.textContent = "Digite um filme.";
         return;
     }
 
-    jogadores.unshift(valor);
+    filmes.unshift(valor);
 
     input.value = "";
 
@@ -102,8 +102,8 @@ function adicionarInicio() {
 function editarItem(indice) {
 
     let novoValor = prompt(
-        "Editar jogador:",
-        jogadores[indice]
+        "Editar filme:",
+        filmes[indice]
     );
 
     if (novoValor === null) {
@@ -116,14 +116,14 @@ function editarItem(indice) {
         return;
     }
 
-    jogadores[indice] = novoValor;
+    filmes[indice] = novoValor;
 
     renderizarLista();
 }
 
 function removerItem(indice) {
 
-    jogadores.splice(indice, 1);
+    filmes.splice(indice, 1);
 
     renderizarLista();
 }
